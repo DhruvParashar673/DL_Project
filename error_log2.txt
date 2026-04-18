@@ -1,0 +1,64 @@
+﻿python : Traceback (most 
+recent call last):
+At line:1 char:1
++ python -c "from 
+transformers import 
+AutoTokenizer" 2>&1 | 
+Out-File -F ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo        
+      : NotSpecified: (T  
+  raceback (most recent   
+  call last)::String)     
+[], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+  File "<string>", line 
+1, in <module>
+    from transformers 
+import AutoTokenizer
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\__init__.py", line 
+30, in <module>
+    from . import 
+dependency_versions_check
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\dependency_versions_c
+heck.py", line 16, in 
+<module>
+    from .utils.versions 
+import require_version, 
+require_version_core
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\utils\__init__.py", 
+line 76, in <module>
+    from .hub import (
+    ...<19 lines>...
+    )
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\utils\hub.py", line 
+29, in <module>
+    from huggingface_hub 
+import (
+    ...<14 lines>...
+    )
+ImportError: cannot 
+import name 
+'is_offline_mode' from 
+'huggingface_hub' (C:\User
+s\dhruv\AppData\Roaming\Py
+thon\Python313\site-packag
+es\huggingface_hub\__init_
+_.py)

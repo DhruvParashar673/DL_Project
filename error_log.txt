@@ -1,0 +1,134 @@
+﻿python : Warning: You are 
+sending unauthenticated 
+requests to the HF Hub. 
+Please set a HF_TOKEN to 
+enable higher rate limits 
+and faster downloads.
+At line:1 char:1
++ python -c "from 
+transformers import 
+AutoTokenizer; t = 
+AutoTokenizer. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (W  
+  arning: You ar...ster   
+  downloads.:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+Traceback (most recent 
+call last):
+  File "<string>", line 
+1, in <module>
+    from transformers 
+import AutoTokenizer; t = 
+AutoTokenizer.from_pretrai
+ned('Salesforce/codet5-sma
+ll')
+                          
+                      ~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\models\auto\tokenizat
+ion_auto.py", line 723, 
+in from_pretrained
+    return tokenizer_class
+_from_name(tokenizer_confi
+g_class).from_pretrained(
+           ~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_n
+ame_or_path, *inputs, 
+**kwargs
+        ^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^
+    )
+    ^
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\tokenization_utils_ba
+se.py", line 1721, in 
+from_pretrained
+    return 
+cls._from_pretrained(
+           
+~~~~~~~~~~~~~~~~~~~~^
+        
+resolved_vocab_files,
+        
+^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\tokenization_utils_ba
+se.py", line 1910, in 
+_from_pretrained
+    tokenizer = 
+cls(*init_inputs, 
+**init_kwargs)
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\models\roberta\tokeni
+zation_roberta.py", line 
+157, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        errors=errors,
+        ^^^^^^^^^^^^^^
+    ...<9 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\tokenization_utils_to
+kenizers.py", line 467, 
+in __init__
+    
+self.add_tokens(tokens)
+    
+~~~~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\tokenization_utils_ba
+se.py", line 1241, in 
+add_tokens
+    return self._add_token
+s(new_tokens, special_toke
+ns=special_tokens)
+           ~~~~~~~~~~~~~~~
+~^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^
+  File "C:\Users\dhruv\App
+Data\Roaming\Python\Python
+313\site-packages\transfor
+mers\tokenization_utils_to
+kenizers.py", line 730, 
+in _add_tokens
+    return self._tokenizer
+.add_tokens(new_tokens)
+           ~~~~~~~~~~~~~~~
+~~~~~~~~~~~^^^^^^^^^^^^
+TypeError: Input must be 
+a List[Union[str, 
+AddedToken]]
